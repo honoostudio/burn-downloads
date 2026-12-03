@@ -1,608 +1,608 @@
 1
-00:00:00,000 --> 00:00:04,110
+00:00:00,000 --> 00:00:04,352
 Olá, igreja! Seja bem-vindo à aula completa do aplicativo Aviva-Nos.
 
 2
-00:00:04,460 --> 00:00:10,811
+00:00:04,702 --> 00:00:11,081
 Nesta aula você vai aprender, passo a passo, todas as funções que temos disponíveis, separadas por ministério.
 
 3
-00:00:11,161 --> 00:00:15,909
+00:00:11,431 --> 00:00:16,743
 Assista até o final, porque cada parte foi pensada para facilitar o seu serviço na igreja.
 
 4
-00:00:16,809 --> 00:00:21,267
+00:00:17,643 --> 00:00:22,357
 O aplicativo Aviva-Nos nasceu para facilitar e otimizar os processos da igreja.
 
 5
-00:00:21,617 --> 00:00:28,456
+00:00:22,707 --> 00:00:29,918
 Tudo o que antes dependia de mensagens soltas no WhatsApp, ligações e de alguém lembrando de tudo, agora está num lugar só.
 
 6
-00:00:28,806 --> 00:00:32,974
+00:00:30,268 --> 00:00:34,684
 O objetivo é simples: evitar a sobrecarga dos nossos pastores e líderes.
 
 7
-00:00:33,324 --> 00:00:40,417
+00:00:35,034 --> 00:00:43,397
 Quando cada um faz a sua parte pelo app, o pastor não precisa resolver troca de escala por telefone, e o líder não precisa montar planilha na mão.
 
 8
-00:00:40,767 --> 00:00:44,448
+00:00:43,747 --> 00:00:47,651
 O app avisa as pessoas, organiza a escala e registra tudo sozinho.
 
 9
-00:00:44,798 --> 00:00:48,234
+00:00:48,001 --> 00:00:51,499
 Por isso, guarde a regra de ouro: se é da igreja, é pelo app.
 
 10
-00:00:49,134 --> 00:00:51,189
+00:00:52,399 --> 00:00:54,682
 Vamos começar pelos primeiros passos.
 
 11
-00:00:51,539 --> 00:00:56,740
+00:00:55,032 --> 00:01:00,365
 No menu Mais, toque em Como instalar o app. Ali tem o passo a passo para iPhone e para Android.
 
 12
-00:00:57,090 --> 00:01:03,522
+00:01:00,715 --> 00:01:06,731
 Instale o app na tela inicial do celular. No iPhone, isso é necessário para receber as notificações.
 
 13
-00:01:03,872 --> 00:01:10,629
+00:01:07,081 --> 00:01:14,121
 Depois, entre com o seu e-mail e senha, ou com a sua conta Google. Se esquecer a senha, o app manda um código para o seu e-mail.
 
 14
-00:01:11,529 --> 00:01:14,490
+00:01:15,021 --> 00:01:18,157
 Agora abra as Configurações, no ícone da engrenagem.
 
 15
-00:01:14,840 --> 00:01:19,879
+00:01:18,507 --> 00:01:24,267
 Escolha o idioma: português ou japonês. O app abre sempre no idioma escolhido no seu aparelho.
 
 16
-00:01:20,229 --> 00:01:24,130
+00:01:24,617 --> 00:01:28,820
 Muito importante: toque em Ativar notificações e depois em Permitir.
 
 17
-00:01:24,480 --> 00:01:29,437
+00:01:29,170 --> 00:01:33,927
 Sem as notificações, você não recebe os avisos da escala, das trocas e do Kids.
 
 18
-00:01:29,787 --> 00:01:34,396
+00:01:34,277 --> 00:01:39,291
 Você também pode escolher a aparência: clara, escura, ou igual ao sistema do celular.
 
 19
-00:01:35,296 --> 00:01:39,058
+00:01:40,191 --> 00:01:44,308
 Na tela Início você encontra o banner do próximo culto, com dia e hora.
 
 20
-00:01:39,408 --> 00:01:48,243
+00:01:44,658 --> 00:01:54,109
 Também aparecem a live da igreja, a agenda com os próximos eventos, os cartões de aniversário das crianças, os pedidos de oração e o cardápio da cantina.
 
 21
-00:01:48,593 --> 00:01:52,146
+00:01:54,459 --> 00:01:58,043
 E todos os dias, às oito da manhã, chega o versículo do dia.
 
 22
-00:01:53,046 --> 00:01:56,598
+00:01:58,943 --> 00:02:02,591
 A Minha área é o lugar mais importante para quem serve na igreja.
 
 23
-00:01:56,948 --> 00:02:03,682
+00:02:02,941 --> 00:02:10,535
 Em Minha ficha, mantenha seus dados e os aniversários da sua família atualizados. Quem deseja se batizar marca isso na ficha.
 
 24
-00:02:04,032 --> 00:02:09,326
+00:02:10,885 --> 00:02:16,539
 Em Meus cargos na igreja, você informa o seu cargo e as equipes em que serve. A liderança aprova.
 
 25
-00:02:09,676 --> 00:02:17,350
+00:02:16,889 --> 00:02:25,443
 Ali também ficam a sua escala, as suas trocas e a caixa das datas em que você não pode servir. Vamos ver isso com calma na parte dos obreiros.
 
 26
-00:02:18,250 --> 00:02:21,141
+00:02:26,343 --> 00:02:29,479
 Na Agenda ficam os eventos e a programação da igreja.
 
 27
-00:02:21,491 --> 00:02:29,131
+00:02:29,829 --> 00:02:37,232
 Em Conteúdos você assiste às pregações, cortes, devocionais e louvores, lê as apostilas da EBD e vê as fotos dos cultos.
 
 28
-00:02:29,481 --> 00:02:36,958
+00:02:37,582 --> 00:02:45,497
 Em Pedidos de oração, escreva o seu pedido e envie. Você escolhe se ele aparece no mural da igreja e se quer publicar sem o seu nome.
 
 29
-00:02:37,308 --> 00:02:40,663
+00:02:45,847 --> 00:02:49,281
 Na aba Meus pedidos, você acompanha os pedidos que enviou.
 
 30
-00:02:41,563 --> 00:02:44,256
+00:02:50,181 --> 00:02:52,997
 Obreiros, prestem muita atenção nesta parte.
 
 31
-00:02:44,606 --> 00:02:47,230
+00:02:53,347 --> 00:02:56,163
 A escala agora é toda feita pelo aplicativo.
 
 32
-00:02:47,580 --> 00:02:52,166
+00:02:56,513 --> 00:03:01,377
 Toda e qualquer troca ou alteração deve ser feita dentro do app, pelo botão de troca.
 
 33
-00:02:52,516 --> 00:02:56,336
+00:03:01,727 --> 00:03:05,994
 Não resolvam troca por mensagem particular, nem ligando para o pastor.
 
 34
-00:02:56,686 --> 00:03:02,816
+00:03:06,344 --> 00:03:12,509
 Quando a troca é feita pelo app, a escala se atualiza sozinha, a liderança é avisada, e fica tudo registrado.
 
 35
-00:03:03,716 --> 00:03:05,922
+00:03:13,409 --> 00:03:15,905
 Veja como a escala dos obreiros funciona.
 
 36
-00:03:06,272 --> 00:03:09,882
+00:03:16,255 --> 00:03:20,031
 Cada semana tem um casal de obreiros e um cooperador voluntário.
 
 37
-00:03:10,232 --> 00:03:16,212
+00:03:20,381 --> 00:03:26,035
 O mesmo casal serve na sexta e no domingo da mesma semana, e ninguém serve duas semanas seguidas.
 
 38
-00:03:16,562 --> 00:03:20,137
+00:03:26,385 --> 00:03:30,331
 O app reveza de forma justa: quem serviu há mais tempo entra primeiro.
 
 39
-00:03:20,487 --> 00:03:26,919
+00:03:30,681 --> 00:03:37,487
 Todo dia vinte, o aplicativo monta sozinho a escala do mês seguinte. A liderança confere e envia a notificação.
 
 40
-00:03:27,269 --> 00:03:33,736
+00:03:37,837 --> 00:03:44,898
 Então você recebe no celular os dias em que vai servir. Para ver a qualquer momento, abra Minha área, e depois Minha escala.
 
 41
-00:03:34,636 --> 00:03:39,257
+00:03:45,798 --> 00:03:50,683
 Agora, uma das funções mais importantes: a caixa Datas em que não posso servir.
 
 42
-00:03:39,607 --> 00:03:42,370
+00:03:51,033 --> 00:03:54,212
 Em Minha área, desça até Datas em que não posso servir.
 
 43
-00:03:42,720 --> 00:03:46,726
+00:03:54,562 --> 00:03:58,978
 Escolha a data, escreva o motivo se quiser, e toque em Marcar indisponível.
 
 44
-00:03:47,076 --> 00:03:50,141
+00:03:59,328 --> 00:04:02,613
 Para tirar uma data, é só tocar na lixeira ao lado dela.
 
 45
-00:03:50,491 --> 00:03:57,433
+00:04:02,963 --> 00:04:10,259
 A escala automática evita essas datas. Por isso, se você já sabe que vai viajar ou trabalhar, marque antes do dia vinte.
 
 46
-00:03:57,783 --> 00:04:01,882
+00:04:10,609 --> 00:04:14,855
 Assim o app já monta a escala certa, e ninguém precisa trocar depois.
 
 47
-00:04:02,782 --> 00:04:06,636
+00:04:15,755 --> 00:04:19,872
 Se depois da escala pronta você não puder servir, use o botão de troca.
 
 48
-00:04:06,986 --> 00:04:09,761
+00:04:20,222 --> 00:04:23,315
 Em Minha escala, toque em Pedir troca ao lado do dia.
 
 49
-00:04:10,111 --> 00:04:15,068
+00:04:23,665 --> 00:04:28,935
 Escolha Trocar datas, se você quer ficar com o dia de um colega e passar o seu dia para ele.
 
 50
-00:04:15,418 --> 00:04:19,911
+00:04:29,285 --> 00:04:34,447
 Ou escolha Pedir para cobrir, quando o colega assume o seu dia sem você pegar outra data.
 
 51
-00:04:20,261 --> 00:04:23,814
+00:04:34,797 --> 00:04:39,000
 O app só mostra pessoas do mesmo ministério que estão livres naquele dia.
 
 52
-00:04:24,164 --> 00:04:27,485
+00:04:39,350 --> 00:04:42,891
 Escreva uma mensagem, se quiser, e toque em Enviar pedido.
 
 53
-00:04:28,385 --> 00:04:31,682
+00:04:43,791 --> 00:04:47,375
 Todos os pedidos ficam em Minha área, na seção Minhas trocas.
 
 54
-00:04:32,032 --> 00:04:36,409
+00:04:47,725 --> 00:04:52,333
 Cada pedido mostra se está aguardando, confirmado, recusado ou cancelado.
 
 55
-00:04:36,759 --> 00:04:39,754
+00:04:52,683 --> 00:04:56,374
 Toque no pedido para conversar com o colega dentro do próprio app.
 
 56
-00:04:40,104 --> 00:04:45,131
+00:04:56,724 --> 00:05:02,057
 Se alguém pediu troca com você, aparece Responder. Escolha Aceitar troca, ou Recusar.
 
 57
-00:04:45,481 --> 00:04:51,681
+00:05:02,407 --> 00:05:08,573
 Quando a troca é aceita, a escala muda sozinha e a liderança é avisada. Ninguém precisa editar nada à mão.
 
 58
-00:04:52,581 --> 00:04:54,752
+00:05:09,473 --> 00:05:11,585
 Novidade: a Ana ajuda na troca.
 
 59
-00:04:55,102 --> 00:05:01,813
+00:05:11,935 --> 00:05:18,996
 Se o seu pedido de troca foi recusado, ou ficou vinte e quatro horas sem resposta, aparece o botão Pedir ajuda da Ana.
 
 60
-00:05:02,163 --> 00:05:08,339
+00:05:19,346 --> 00:05:25,149
 A Ana procura quem está livre e sugere uma pessoa. Você escolhe: Sim, trocar, ou Não, outra pessoa.
 
 61
-00:05:08,689 --> 00:05:15,574
+00:05:25,499 --> 00:05:32,603
 Ela só troca depois do seu OK, e avisa a pessoa e a liderança. Se não houver ninguém livre, ela avisa a liderança da equipe.
 
 62
-00:05:16,474 --> 00:05:17,925
+00:05:33,503 --> 00:05:35,145
 Resumindo para os obreiros:
 
 63
-00:05:18,275 --> 00:05:20,911
+00:05:35,495 --> 00:05:38,418
 Um. Marque antes as datas em que não pode servir.
 
 64
-00:05:21,261 --> 00:05:23,571
+00:05:38,768 --> 00:05:41,029
 Dois. Confira sua escala em Minha área.
 
 65
-00:05:23,921 --> 00:05:27,938
+00:05:41,379 --> 00:05:45,411
 Três. Não pode ir? Use o botão Pedir troca. Nada de troca por fora.
 
 66
-00:05:28,288 --> 00:05:31,481
+00:05:45,761 --> 00:05:49,281
 Quatro. Responda os pedidos de troca que chegarem para você.
 
 67
-00:05:31,831 --> 00:05:35,035
+00:05:49,631 --> 00:05:52,725
 E cinco. Se ninguém puder, use Pedir ajuda da Ana.
 
 68
-00:05:35,935 --> 00:05:37,688
+00:05:53,625 --> 00:05:55,566
 Agora, a parte da liderança.
 
 69
-00:05:38,038 --> 00:05:45,399
+00:05:55,916 --> 00:06:02,871
 Em Mais, Administração, Escala, agora existe uma aba para cada ministério: Obreiros, Louvor, Mídia, Kids e Recepção.
 
 70
-00:05:45,749 --> 00:05:49,209
+00:06:03,221 --> 00:06:06,783
 A aba Geral mostra todos juntos, só para conferir conflitos.
 
 71
-00:05:49,559 --> 00:05:55,515
+00:06:07,133 --> 00:06:13,811
 Cada aba é montada separada, e manda a sua própria mensagem no WhatsApp, porque cada ministério tem o seu grupo.
 
 72
-00:05:56,415 --> 00:05:59,828
+00:06:14,711 --> 00:06:18,231
 Para montar a escala, abra a aba do ministério e escolha o mês.
 
 73
-00:06:00,178 --> 00:06:07,620
+00:06:18,581 --> 00:06:26,090
 Toque em Gerar escala. O app preenche todas as sextas e domingos, só nas vagas vazias. O que você já editou continua como está.
 
 74
-00:06:07,970 --> 00:06:09,711
+00:06:26,440 --> 00:06:28,488
 Confira e corrija o que precisar.
 
 75
-00:06:10,061 --> 00:06:15,089
+00:06:28,838 --> 00:06:34,534
 Depois, toque em Enviar notificação da escala. Cada pessoa recebe os dias em que vai servir.
 
 76
-00:06:15,439 --> 00:06:19,328
+00:06:34,884 --> 00:06:39,343
 E toque em Enviar escala do mês no WhatsApp, para mandar no grupo do ministério.
 
 77
-00:06:19,678 --> 00:06:22,592
+00:06:39,693 --> 00:06:42,615
 Para uma data comemorativa, use Culto especial.
 
 78
-00:06:23,492 --> 00:06:31,584
+00:06:43,515 --> 00:06:51,601
 Novidade para a liderança: quando o automático não resolve, como viagens ou um culto especial, converse com a Ana na própria tela da escala.
 
 79
-00:06:31,934 --> 00:06:35,324
+00:06:51,951 --> 00:06:55,492
 Você pode escrever, falar pelo microfone ou mandar uma foto.
 
 80
-00:06:35,674 --> 00:06:38,670
+00:06:55,842 --> 00:06:58,807
 A Ana mostra o plano e só grava depois do seu OK.
 
 81
-00:06:39,570 --> 00:06:44,945
+00:06:59,707 --> 00:07:05,446
 Em Equipes, a liderança coloca as pessoas em cada equipe, define os casais e as restrições de dia.
 
 82
-00:06:45,295 --> 00:06:51,959
+00:07:05,796 --> 00:07:12,815
 Em Trocas, a liderança acompanha as trocas confirmadas nos últimos trinta dias. A escala já foi atualizada sozinha.
 
 83
-00:06:52,309 --> 00:06:58,660
+00:07:13,165 --> 00:07:20,013
 E em Configurações, líderes e administradores enviam avisos para a igreja toda, para um ministério, ou por cargo.
 
 84
-00:06:59,010 --> 00:07:04,374
+00:07:20,363 --> 00:07:26,123
 Se deixar o japonês em branco, o app traduz sozinho. E dá para agendar o envio para um dia e hora.
 
 85
-00:07:05,274 --> 00:07:07,015
+00:07:27,023 --> 00:07:28,985
 Agora, o ministério de louvor.
 
 86
-00:07:07,365 --> 00:07:10,175
+00:07:29,335 --> 00:07:32,237
 Em Mais, Ordem do culto, escolha a data do culto.
 
 87
-00:07:10,525 --> 00:07:15,204
+00:07:32,587 --> 00:07:37,451
 Em Procurar louvor, digite o nome da música ou do cantor. A busca começa sozinha.
 
 88
-00:07:15,554 --> 00:07:21,405
+00:07:37,801 --> 00:07:44,115
 Escolha onde incluir: na lista de louvores, no louvor de oferta, ou no louvor de visitante. E toque em Incluir.
 
 89
-00:07:21,755 --> 00:07:26,527
+00:07:44,465 --> 00:07:49,372
 Use as setas para mudar a ordem, o lápis para corrigir a letra, e a lixeira para tirar.
 
 90
-00:07:26,877 --> 00:07:30,580
+00:07:49,722 --> 00:07:53,733
 A mídia vê essa lista na projeção e no Burn, e projeta com um clique.
 
 91
-00:07:31,480 --> 00:07:35,939
+00:07:54,633 --> 00:07:59,561
 Novidades do louvor. Toque no fone ao lado de cada música para abrir o kit da música.
 
 92
-00:07:36,289 --> 00:07:45,611
+00:07:59,911 --> 00:08:09,340
 Ali ficam o tom, o BPM e o compasso, o link de referência, o áudio guia, o VS com clique e o PDF. O metrônomo toca no próprio celular para você estudar.
 
 93
-00:07:45,961 --> 00:07:53,287
+00:08:09,690 --> 00:08:17,242
 O mapa vocal mostra quem canta cada parte da letra: solo, uníssono ou abrindo vozes. Cada cantor vê a sua parte destacada.
 
 94
-00:07:53,637 --> 00:07:58,955
+00:08:17,592 --> 00:08:23,608
 E cada escalado marca Já estudei nas músicas. O líder vê quem está pronto e pode mandar um lembrete.
 
 95
-00:07:59,855 --> 00:08:09,119
+00:08:24,508 --> 00:08:33,532
 Também é novo: os ensaios. O líder marca o ensaio de vozes, da banda ou a passagem de som, com horário, local e roteiro, e cada um confirma a presença.
 
 96
-00:08:09,469 --> 00:08:14,682
+00:08:33,882 --> 00:08:39,258
 Com Copiar setlist ou Enviar no WhatsApp, a lista do culto vai com tom, BPM e compasso.
 
 97
-00:08:15,032 --> 00:08:19,920
+00:08:39,608 --> 00:08:44,835
 E o modo palco mostra a letra grande no celular ou tablet durante o culto, com o mapa vocal.
 
 98
-00:08:20,270 --> 00:08:25,181
+00:08:45,185 --> 00:08:50,241
 Ligue Seguir telão, e o app acompanha sozinho a música e a estrofe que a mídia está projetando.
 
 99
-00:08:26,081 --> 00:08:28,635
+00:08:51,141 --> 00:08:53,658
 Agora, a equipe de Mídia e Tecnologia.
 
 100
-00:08:28,985 --> 00:08:32,050
+00:08:54,008 --> 00:08:57,464
 Em Mais, Projeção, a mídia controla o telão pelo celular.
 
 101
-00:08:32,400 --> 00:08:39,982
+00:08:57,814 --> 00:09:05,366
 Tem abas para as letras da ordem do culto, a Bíblia em português e japonês, as mídias, textos, cronômetro e as chamadas do Kids.
 
 102
-00:08:40,332 --> 00:08:43,176
+00:09:05,716 --> 00:09:08,895
 Os botões Limpar e Tela preta ficam sempre no topo.
 
 103
-00:08:44,076 --> 00:08:52,551
+00:09:09,795 --> 00:09:19,075
 Recebeu uma arte, um vídeo ou um áudio no WhatsApp? Salve no celular e envie em Mídias do celular. O arquivo chega sozinho no Burn, no computador da projeção.
 
 104
-00:08:52,901 --> 00:09:02,828
+00:09:19,425 --> 00:09:30,219
 E quando a equipe do Kids chama um responsável, aparece no telão uma tarja só com o código de segurança, nunca com o nome da criança. Ela some em trinta segundos e não aparece na live.
 
 105
-00:09:03,728 --> 00:09:07,060
+00:09:31,119 --> 00:09:34,853
 Agora, a ligação do aplicativo com o Burn, o programa do telão.
 
 106
-00:09:07,410 --> 00:09:11,857
+00:09:35,203 --> 00:09:40,152
 O que o pastor e o louvor preparam no celular chega sozinho no computador da projeção.
 
 107
-00:09:12,207 --> 00:09:17,454
+00:09:40,502 --> 00:09:46,070
 A ordem do culto vai para o roteiro, e a Ana limpa as letras da internet. Ela nunca inventa letra.
 
 108
-00:09:17,804 --> 00:09:23,354
+00:09:46,420 --> 00:09:51,924
 O cronograma do culto tem os horários e as partes, como contagem, louvor, oferta e pregação.
 
 109
-00:09:23,704 --> 00:09:30,925
+00:09:52,274 --> 00:09:59,293
 No Burn, na hora de cada parte, a Ana sugere e o operador confirma com Enter. A tecla F6 liga e desliga a Ana.
 
 110
-00:09:31,825 --> 00:09:38,304
+00:10:00,193 --> 00:10:06,763
 Para isso, abra Mais, Cronograma. É a Ana, para o pastor, os líderes de louvor, a mídia e os administradores.
 
 111
-00:09:38,654 --> 00:09:46,363
+00:10:07,113 --> 00:10:14,665
 Escolha a data do culto e toque num dos botões prontos: Monte o cronograma, Gatilhos, Tarefas do Burn, Inclua um louvor ou Dúvidas.
 
 112
-00:09:46,713 --> 00:09:51,589
+00:10:15,015 --> 00:10:20,135
 Você pode escrever, falar pelo microfone, ou mandar a foto do papel com a ordem do culto.
 
 113
-00:09:52,489 --> 00:09:58,468
+00:10:21,035 --> 00:10:26,966
 Novidade importante: quando a Ana monta o cronograma, ele fica como rascunho, e ainda não vai para o Burn.
 
 114
-00:09:58,818 --> 00:10:03,358
+00:10:27,316 --> 00:10:32,457
 Toque em Aprovar, e ele vira o cronograma de verdade. O Burn recebe na próxima busca.
 
 115
-00:10:03,708 --> 00:10:09,118
+00:10:32,807 --> 00:10:38,482
 Toque em Editar para mudar o horário e o título das partes. Ou em Descartar, para apagar o rascunho.
 
 116
-00:10:09,468 --> 00:10:12,196
+00:10:38,832 --> 00:10:41,797
 Assim, nada vai para o telão sem um líder aprovar.
 
 117
-00:10:13,096 --> 00:10:15,093
+00:10:42,697 --> 00:10:44,937
 Também é novo: as tarefas do Burn.
 
 118
-00:10:15,443 --> 00:10:20,226
+00:10:45,287 --> 00:10:50,450
 Por exemplo: às dezoito e vinte, contagem de dez minutos, e depois o vídeo de abertura.
 
 119
-00:10:20,576 --> 00:10:25,139
+00:10:50,800 --> 00:10:55,536
 No horário, o Burn mostra um aviso com o botão Cancelar e faz os passos em ordem.
 
 120
-00:10:25,489 --> 00:10:30,888
+00:10:55,886 --> 00:11:02,243
 As tarefas chegam desligadas, para o operador conferir e ligar. Você pode montar à mão ou pedir para a Ana.
 
 121
-00:10:31,788 --> 00:10:39,961
+00:11:03,143 --> 00:11:11,719
 E a Ana aprende a cada culto. Depois do culto, o Burn manda para o app o que o operador corrigiu, e a Ana lê isso antes de montar o próximo cronograma.
 
 122
-00:10:40,311 --> 00:10:44,711
+00:11:12,069 --> 00:11:16,741
 Se existem duas músicas com o mesmo nome, ela pergunta qual versão você quer.
 
 123
-00:10:45,061 --> 00:10:52,910
+00:11:17,091 --> 00:11:25,283
 Ela também cria temas e artes por pedido, como um tema de Natal com fundo vermelho. Mas não troca o telão sozinha: o operador abre e projeta.
 
 124
-00:10:53,260 --> 00:10:56,673
+00:11:25,633 --> 00:11:29,516
 E você pode perguntar para a Ana como fazer qualquer coisa no Burn.
 
 125
-00:10:57,573 --> 00:11:00,383
+00:11:30,416 --> 00:11:32,933
 Agora o Aviva Kids. Primeiro, para os pais.
 
 126
-00:11:00,733 --> 00:11:08,000
+00:11:33,283 --> 00:11:40,622
 Toque em Cadastrar criança e preencha o nome, a data de nascimento, as alergias e quem pode buscar. Leia e aceite os termos.
 
 127
-00:11:08,350 --> 00:11:11,926
+00:11:40,972 --> 00:11:44,855
 Com a Família compartilhada, pai e mãe veem as mesmas crianças.
 
 128
-00:11:12,276 --> 00:11:19,800
+00:11:45,205 --> 00:11:53,461
 No dia do culto, toque em Fazer check-in. A equipe confere se a criança está na sala, e então aparece o código de saída de quatro dígitos.
 
 129
-00:11:20,150 --> 00:11:26,651
+00:11:53,811 --> 00:12:00,851
 Mostre esse código na hora de buscar. Durante o culto, a equipe pode chamar você na sala, e você recebe a notificação.
 
 130
-00:11:27,551 --> 00:11:33,228
+00:12:01,751 --> 00:12:07,703
 Para a equipe do Kids: no dia do culto, toque em Abrir check-in. Ele fecha sozinho depois de seis horas.
 
 131
-00:11:33,578 --> 00:11:37,096
+00:12:08,053 --> 00:12:11,871
 Quando os pais fazem o check-in, confirme se a criança está na sala.
 
 132
-00:11:37,446 --> 00:11:43,031
+00:12:12,221 --> 00:12:18,451
 Cada criança mostra as alergias em destaque. Você pode chamar o responsável à sala ou mandar um aviso.
 
 133
-00:11:43,381 --> 00:11:47,560
+00:12:18,801 --> 00:12:23,302
 Na saída, digite o código de quatro dígitos e escolha quem está retirando.
 
 134
-00:11:47,910 --> 00:11:53,216
+00:12:23,652 --> 00:12:29,561
 Criança visitante também faz check-in, pela equipe ou pelo código QR, sem precisar de cadastro.
 
 135
-00:11:53,566 --> 00:12:03,794
+00:12:29,911 --> 00:12:40,621
 A equipe ainda publica materiais, como desenhos e deveres, e faz os cartões de aniversário. A líder do Kids monta a escala das professoras, e as trocas também são pelo botão de troca.
 
 136
-00:12:04,694 --> 00:12:11,602
+00:12:41,521 --> 00:12:48,923
 A Recepção agora tem a sua própria escala, com duas pessoas por culto. As trocas são pelo botão de troca, igual aos obreiros.
 
 137
-00:12:11,952 --> 00:12:15,633
+00:12:49,273 --> 00:12:53,327
 Em Mais, Ficha de visitante, preencha os dados de quem está visitando.
 
 138
-00:12:15,983 --> 00:12:22,090
+00:12:53,677 --> 00:13:00,845
 Depois de salvar, envie a mensagem de boas-vindas com o vídeo pelo WhatsApp ou pelo Line. A mensagem já vem pronta.
 
 139
-00:12:22,440 --> 00:12:27,037
+00:13:01,195 --> 00:13:06,080
 Se o visitante tem criança, encaminhe ao Kids e mostre o código QR do check-in.
 
 140
-00:12:27,387 --> 00:12:30,928
+00:13:06,430 --> 00:13:10,569
 Cada ficha nova avisa os administradores e os líderes da recepção.
 
 141
-00:12:31,828 --> 00:12:40,071
+00:13:11,469 --> 00:13:20,215
 Na Cantina, veja o cardápio do culto com foto, preço e ingredientes, e faça a sua reserva. O pagamento é feito na cantina, na hora de retirar.
 
 142
-00:12:40,421 --> 00:12:44,926
+00:13:20,565 --> 00:13:25,728
 A equipe da cantina cadastra os itens, escreve o aviso e marca as reservas entregues.
 
 143
-00:12:45,276 --> 00:12:51,801
+00:13:26,078 --> 00:13:32,606
 Para a Intercessão, a liderança vê todos os pedidos de oração e marca cada um como aberto, orando ou respondido.
 
 144
-00:12:52,701 --> 00:12:58,215
+00:13:33,506 --> 00:13:39,053
 A Tesouraria é só para os tesoureiros e o pastor, com uma senha própria, diferente da senha do app.
 
 145
-00:12:58,565 --> 00:13:01,503
+00:13:39,403 --> 00:13:42,667
 Ela bloqueia sozinha depois de cinco minutos sem uso.
 
 146
-00:13:01,853 --> 00:13:09,898
+00:13:43,017 --> 00:13:50,547
 Em cada culto, lance dízimos, ofertas e despesas, assine e envie. Outra pessoa da tesouraria confere, assina e fecha a folha.
 
 147
-00:13:10,798 --> 00:13:14,943
+00:13:51,447 --> 00:13:55,885
 Jovens, adolescentes, mulheres, homens e evangelismo também usam o app.
 
 148
-00:13:15,293 --> 00:13:19,914
+00:13:56,235 --> 00:14:01,483
 O líder envia avisos só para o seu ministério, e os eventos aparecem na agenda da igreja.
 
 149
-00:13:20,814 --> 00:13:26,468
+00:14:02,383 --> 00:14:08,100
 Recapitulando: o aplicativo está aqui para servir a igreja e aliviar os nossos pastores e líderes.
 
 150
-00:13:26,818 --> 00:13:35,781
+00:14:08,450 --> 00:14:18,285
 Mantenha sua ficha atualizada, ative as notificações, confira sua escala, marque antes as datas em que não pode servir, e faça toda troca pelo botão de troca.
 
 151
-00:13:36,131 --> 00:13:40,798
+00:14:18,635 --> 00:14:24,075
 Se cada um fizer a sua parte pelo app, a igreja inteira ganha tempo para o que realmente importa.
 
 152
-00:13:41,148 --> 00:13:43,459
+00:14:24,425 --> 00:14:26,345
 Deus abençoe, e até a próxima!
 
