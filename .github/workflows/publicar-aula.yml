@@ -1,0 +1,22 @@
+# Publica a vídeo aula do app Aviva-Nos como Release (link direto para baixar).
+name: Publicar vídeo aula
+on:
+  push:
+    branches: ["claude/project-thread-oxq6sv"]
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Conferir e criar a Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo "$(cat aula/sha256.txt)  aula/Aula-Aviva-Nos.mp4" | sha256sum -c -
+          gh release view aula-aviva-nos-v1 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 && exit 0
+          gh release create aula-aviva-nos-v1 aula/Aula-Aviva-Nos.mp4 aula/Aula-Aviva-Nos.srt \
+            --repo "$GITHUB_REPOSITORY" --target main --latest=false \
+            --title "Vídeo aula do app Aviva-Nos (03/12/2026)" \
+            --notes "Vídeo aula completa do app Aviva-Nos, por ministério, com voz sintética e legendas. 1920x1080, 13 min 44 s. Telas reais do app com dados de exemplo."
