@@ -23,7 +23,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          cp "Burn Project Biblias livres.burnbib" Burn-Project-Biblias-livres.burnbib
+          gh release download v2.37.0 --repo "$GITHUB_REPOSITORY" --pattern Burn-Project-Biblias-livres.burnbib
+          test "$(stat -c %s Burn-Project-Biblias-livres.burnbib)" = 60303811
           gh release create "v$V" "Burn-Project-$V.exe" Burn-Project-Biblias-livres.burnbib \
             --repo "$GITHUB_REPOSITORY" --target main --latest \
             --title "Burn Project $V" --notes-file envio/notas.md
